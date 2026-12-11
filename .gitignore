@@ -1,0 +1,5 @@
+.env
+.venv
+venv/
+*.wav
+__pycache__/
