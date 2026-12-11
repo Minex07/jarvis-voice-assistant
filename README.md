@@ -96,7 +96,7 @@ Anything else goes to the LLM. To add an app, add one line to the `APLICATII` di
 
 - A better voice (replace only `tts.py`)
 - Custom personality and commands
-- Simple animated circle interface
+- Simple animated interface
 
 ## Privacy note
 
